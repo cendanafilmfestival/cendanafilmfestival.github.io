@@ -1,6 +1,6 @@
 @font-face {
-  font-family: 'Gruppo';
-  src: url('Gruppo/Gruppo-Regular.ttf') format('ttf');
+  font-family: 'Helvetica';
+  src: url('helvetica-255-webfont/Helvetica.woff') format('woff');
 }
 
 html{
