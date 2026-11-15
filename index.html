@@ -2,31 +2,39 @@
 <html lang="id">
 
 <head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gruppo&display=swap" rel="stylesheet">
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="stylesheet" href="indexstyles.css?rnd=2">
+  <link rel="stylesheet" href="styles.css?v=0.5">
   <link rel="icon" type="image/x-icon" href="logos/favicon.png">
-  <title>Cendana Multimedia</title>
-  <script src="script.js"></script>
+  <title>Festival Film Cendana 2027</title>
+  
 
 </head>
 
 <body>
-    <video autoplay loop muted playsinline class="bg-vid" poster="files/fallback-image.jpg">
-        <source src="files/website loop test.webm" type="video/webm">
-        <source src="files\loop.mp4" type="video/mp4">
-        <p>Maaf, browser Anda tidak mendukung video.</p>
-    </video>
-    <div class="container">
-        <div class="top">
-        </div>
-        <div class="middle">
-            <img class="cendana-multimedia" alt="cendana multimedia" src="files/cendana multimedia.svg"/>
-        </div>
-        <div class="bottom">
-            <p class="ffc"><a href="ffc.html">Festival Film Cendana</a></p><p class="info"><a href="ffc.html">Ekstrakurikuler</a></p>
-        </div>
+  <div class="landing">
+    <img class="bg active" data-index="0" alt="ruang-kepala" src="images/image-2.png">
+    <img class="bg" data-index="1" alt="vistara" src="images/image-3.png">
+    <img class="bg" data-index="2" alt="a-missing-piece" src="images/image-1.png">
+    <img class="landing-header" src="logos/landing-header.png">
+    <img class="landing-year" src="logos/landing-year.png">
+
+    <div class="rolling-credits">
+      <p class="pemenang">pemenang 2025</p>
+      <a href="https://www.youtube.com/watch?v=QauQUE5ZGiY"><p class="credits active" data-index="0" id="ruang-kepala">Ruang Kepala</p></a>
+      <a href="https://www.youtube.com/watch?v=Ln0mAwJEI14"><p class="credits" data-index="1" id="vistara">Vistara</p></a>
+      <a href="https://youtu.be/d0DqAJp0Bmw"><p class="credits" data-index="2" id="a-missing-piece">A Missing Piece</p></a>
     </div>
+    <div class="landing-buttons">
+      <div><a href="#section-6"><button>daftar</button></a></div>
+      <div><a href="#section-6"><button>teknis</button></a></div>
+      <div><a href="#section-5"><button>siapa kami</button></a></div>
+      <div><a href="#section-1"><button>informasi</button></a></div>
+    </div>
+  </div>
 </body>
-</html>
